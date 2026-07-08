@@ -1,0 +1,550 @@
+<html>
+
+<head>
+    <script>
+        //             ================================================================================
+        //             TOPIC 1: OBJECTS — Create, Update & Access Properties
+        // ================================================================================
+
+        // Task 01
+        // Create an object student with properties: name = "Rohan", age = 20, course = "MERN".
+        // Print the object using console.log().
+
+
+
+        // let person = {
+        //     name: "Rohan",
+        //     age: 20,
+        //     course: "MERN",
+        // };
+        // console.log(person);
+        // console.log(person.age);
+        // console.log(person["name"]);
+
+
+
+
+
+
+
+        // Task 02
+        // Using student = { name: "Rohan", age: 20, course: "MERN" }, print all properties
+        // (name, age, course) using console.log().
+
+
+
+
+        // let  student = { name: "Rohan", age: 20, course: "MERN" };
+        // console.log(student.name);
+        // console.log(student.age);
+        // console.log(student.course);
+
+
+
+
+
+        // Task 03
+        // Using student = { name: "Rohan", age: 20, course: "MERN" }, add a new property
+        // city = "Delhi" and print the updated object.
+
+
+        // let student = { name: "Rohan", age: 20, course: "MERN" };
+
+        // student.city="Delhi";
+        // console.log(student);
+
+
+
+
+
+
+
+        // Task 04
+        // Using student = { name: "Rohan", age: 20, course: "MERN" }, update age to 21 and print
+        // the updated object.
+
+
+        //  let student = { name: "Rohan", age: 20, course: "MERN" };
+
+        //  student.age=21;
+        //  console.log(student);
+
+
+
+
+
+
+
+        // Task 05
+        // Using person = { name: "Rahul", age: 18, isStudent: true }, delete the property
+        // isStudent and print the updated object.
+
+
+
+        // let person = { name: "Rahul", age: 18, isStudent: true };
+
+        // delete person.isStudent;
+        // console.log(person);
+
+
+
+
+        // Task 06
+        // Using car = { brand: "Toyota", model: "Corolla", year: 2020 }, access and print all
+        // properties using dot notation.
+        // (Hint: car.brand, car.model, car.year)
+
+
+
+        //    let  car = { brand: "Toyota", model: "Corolla", year: 2020 };
+        //    console.log(car.brand);
+        //    console.log(car.model);
+        //    console.log(car.year);
+
+
+
+
+
+
+
+
+        // Task 07
+        // Using person = { name: "Sneha", age: 22, city: "Mumbai" }, access and print the name
+        // using bracket notation.
+        // (Hint: person["name"])
+
+
+        // let person = { name: "Sneha", age: 22, city: "Mumbai" };
+        // console.log(person["name"]);
+        // console.log(person["age"]);
+        // console.log(person["city"]);
+
+
+
+
+
+
+
+
+        // Task 08
+        // Using person = { name: "Rohan", age: 20, city: "Delhi" }, loop through the object
+        // using for...in and print each key and value.
+        // (Example: name : Rohan)
+
+
+
+        // let person = { name: "Rohan", age: 20, city: "Delhi" };
+        // for(let key in person){
+        //     console.log(key,":",person[key]);
+        // }
+
+
+
+
+
+
+
+
+
+        // Task 09
+        // Using person = { name: "Rahul", age: 19, city: "Pune" }, check whether the object
+        // contains the property "email" using the in operator. Print true or false.
+
+
+        // let person = { name: "Rahul", age: 19, city: "Pune" };
+        // console.log("email" in person);
+
+
+
+
+
+
+
+
+
+        // Task 10
+        // Create an object mobile with properties: brand = "Samsung", model = "Galaxy", price = 25000.
+        // Display all details using console.log()
+        // 
+
+
+        // let mobile = {
+        //     brand: "Samsung", model: "Galaxy", price: 25000
+        // };
+        // console.log(mobile);
+
+
+
+
+
+
+
+        // ================================================================================
+        // TOPIC 2: NESTED OBJECTS & ARRAY OF OBJECTS
+        // ================================================================================
+
+        // Task 11
+        // Create a student object with a nested address object:
+        // { name: "Rohan", age: 20, address: { city: "Delhi", pincode: 110001 } }
+        // Print the full object.
+
+
+
+        // let object = {
+        //     name: "Rohan", age: 20,
+        //     address: { city: "Delhi", pincode: 110001 }
+        // };
+        // console.log(object);
+        // console.log(object.address.pincode);
+        // console.log(object.address.city);
+
+
+
+
+
+
+
+
+
+
+
+        // Task 12
+        // Using student = { name: "Rohan", address: { city: "Delhi", pincode: 110001 } },
+        // print the city from the nested address object.
+
+        // let student = { name: "Rohan", address: { city: "Delhi", pincode: 110001 } };
+        // console.log(student.address.city);
+
+
+
+
+
+
+
+
+
+
+        // Task 13
+        // Using student = { name: "Rohan", address: { city: "Delhi", pincode: 110001 } },
+        // update pincode to 110002 and print the updated object.
+
+
+        // let student = { name: "Rohan", address: { city: "Delhi", pincode: 110001 } };
+        // console.log(student.address.pincode);
+
+
+
+
+
+        // Task 14
+        // Create an employee object:
+        // { name: "Sneha", age: 25, company: { name: "TechCorp", location: "Bangalore" } }
+        // Print the company name and location.
+
+
+
+        // let employee= { name: "Sneha", age: 25, company: { name: "TechCorp", location: "Bangalore" } };
+
+        // console.log(employee.company.name);
+        // console.log(employee.company.location);
+
+
+
+
+
+
+
+
+
+        // Task 15
+        // Create an array of three student objects:
+        // [
+        //   { name: "Rohan", marks: 80 },
+        //   { name: "Rahul", marks: 75 },
+        //   { name: "Sneha", marks: 90 }
+        // ]
+        // Print the array.
+
+
+
+
+        // let arr=[
+        //   { name: "Rohan", marks: 80 },
+        //    { name: "Rahul", marks: 75 },
+        //    { name: "Sneha", marks: 90 }
+        //  ];
+        //  console.log( arr[0].name);
+        // console.log(arr);
+        // for(let key in arr){
+        //     console.log(key)
+        // }
+        // let demo=arr.forEach((item)=>console.log(item));
+
+
+
+
+
+
+
+
+
+
+        // Task 16
+        // Using students = [
+        //   { name: "Rohan", marks: 80 },
+        //   { name: "Rahul", marks: 75 },
+        //   { name: "Sneha", marks: 90 }
+        // ], print the name of the first student.
+
+
+        // let students = [
+        //     { name: "Rohan", marks: 80 },
+        //     { name: "Rahul", marks: 75 },
+        //     { name: "Sneha", marks: 90 }
+
+        // ];
+        // console.log(students[0].name);
+
+
+
+
+
+        // Task 17
+        // Using the same students array, print all student names using forEach().
+
+
+
+        // let students = [
+        //     { name: "Rohan", marks: 80 },
+        //     { name: "Rahul", marks: 75 },
+        //     { name: "Sneha", marks: 90 }
+
+        // ];
+        // students.forEach((item)=>console.log(item.name));
+
+
+
+
+
+
+
+
+
+        // Task 18
+        // Using students = [{ name: "Rohan" }, { name: "Rahul" }], use push() to add
+        // { name: "Karan", marks: 70 } and print the updated array.
+
+
+
+        // let students = [{ name: "Rohan" }, { name: "Rahul" }];
+        // students.push({name:"Karan"});
+        // console.log(students);
+
+
+
+
+
+
+
+
+        // Task 19
+        // Using students = [{ name: "Rohan" }, { name: "Rahul" }, { name: "Sneha" }],
+        // use pop() to remove the last student and print the updated array.
+
+
+
+        // let  students = [{ name: "Rohan" }, { name: "Rahul" }, { name: "Sneha" }];
+        // students.pop({});
+        // console.log(students);
+
+
+
+
+
+
+        // Task 20
+        // Using students = [
+        //   { name: "Rohan", marks: 80 },
+        //   { name: "Rahul", marks: 75 },
+        //   { name: "Sneha", marks: 90 }
+        // ], calculate and print the total marks of all students using forEach().
+
+
+
+
+    //     let students = [
+    //         { name: "Rohan", marks: 80 },
+    //         { name: "Rahul", marks: 75 },
+    //         { name: "Sneha", marks: 90 },
+    //     ];
+    //      let sum = 0;
+    //     students.forEach((item) => {
+    //         sum = sum + item.marks;
+    //     });
+    //    console.log(sum);
+
+
+
+
+
+
+
+
+
+        // ================================================================================
+        // TOPIC 3: STRING — length, toUpperCase, toLowerCase
+        // ================================================================================
+
+        // Task 21
+        // let text = "Hello, World!". Use length to find the number of characters and print the result.
+
+
+        //  let text = "Hello, World!";
+        //  console.log(text.length);
+         
+
+
+
+
+
+
+        // Task 22
+        // let text = "hello, javascript!". Use toUpperCase() and print the result.
+
+
+        //  let text = "hello, javascript!";
+        //  console.log(text.toUpperCase());
+
+
+
+
+        // Task 23
+        // let text = "HELLO, JAVASCRIPT!". Use toLowerCase() and print the result.
+
+
+
+        // let text = "HELLO, JAVASCRIPT!";
+        // console.log(text.toLowerCase());
+
+
+
+
+        // ================================================================================
+        // TOPIC 4: STRING — match, slice, replace
+        // ================================================================================
+
+        // Task 24
+        // let text = "Hello, JavaScript!". Use match() to find "JavaScript" and print the result.
+
+
+        //  let text = "Hello, JavaScript!";
+        // console.log(text.match(/JavaScript/));
+
+
+
+        
+
+        // Task 25
+        // let text = "Hello, World!". Use slice(7, 12) to extract a part of the string and print the result.
+        // (Hint: Output is "World")
+
+
+        // let text = "Hello, World!";
+        // console.log(text.slice(7,12));
+
+
+
+
+
+
+
+
+        // Task 26
+        // let text = "Hello, World!". Use replace() to replace "World" with "JavaScript" and print the result.
+
+
+
+        //  let text = "Hello, World!";
+        //  text.replace("world");
+        //  console.log(text.replace("World","JavaScript"));
+
+
+
+
+
+        // ================================================================================
+        // TOPIC 5: STRING — split, trim, includes
+        // ================================================================================
+
+        // Task 27
+        // let text = "apple,banana,mango". Use split(",") to convert the string into an array and print the result.
+
+
+
+        // let text="apple,banana,mango";
+        // let newText=text.split(",")
+        // console.log(newText);
+
+
+
+        // Task 28
+        // let text = "   Hello, Students!   ". Use trim() to remove extra spaces and print the result.
+
+
+        // let text = "   Hello, Students!      ";
+        // console.log(text.trim());
+
+
+
+
+        // Task 29
+        // let text = "Learning JavaScript is fun". Use includes() to check whether the word " let text = "Learning JavaScript is fun""
+        // exists in the string. Print true or false.
+
+
+
+        //  let text = "Learning JavaScript is fun";
+        //  console.log(text.includes("JavaScript"));
+
+
+        // ================================================================================
+        // TOPIC 6: MIXED PRACTICE — Objects & Strings Together
+        // ================================================================================
+
+        // Task 30
+        // let name = "Rohan" and age = 20. Write one program that uses length, toUpperCase(), toLowerCase(),
+        // match(), slice(), replace(), split(), trim(), includes(), and template strings together.
+        // Print the result after each step using console.log().
+        // (Hint for template string: `Hello, ${name}!`)
+
+
+        
+         let name = "Rohan";
+         let age = 20;
+         console.log(name.toLowerCase());
+         console.log(name.toUpperCase());
+         console.log(name.length);
+         console.log(name.match(/R/));
+         console.log(name.replace("Rohan","Rohit"));
+         console.log(name.includes("h"));
+         console.log(name.split(" "));
+         console.log(name.slice(0,3));
+         
+
+
+
+
+
+
+
+
+
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,668 @@
+<html>
+    <head>
+        <script>
+            
+// TOPIC 1: ARRAY map() METHOD — Transform Every Element
+// ================================================================================
+
+// Task 01
+// Create an array nums = [1, 2, 3, 4, 5]. Use map() to multiply every element by 2
+// and print the new array.
+
+/*
+let nums=[1,2,3,4,5];
+const newNums=  nums.map((item)=>item*2);
+console.log(newNums);
+
+*/
+
+// Task 02
+// Create an array nums = [5, 10, 15]. Use map() to add 10 to every number and print
+// the new array.
+
+/*
+ let nums = [5, 10, 15];
+ const newNum=nums.map((item)=>item+10);
+ console.log(newNum);
+ */
+
+
+
+// Task 03
+// Create an array names = ["rohan", "rahul", "sneha"]. Use map() to convert every name
+// into uppercase and print the new array.
+
+/*
+
+ let names = ["rohan", "rahul", "sneha"];
+ const newNames=names.map((item)=>item.toUpperCase());
+ console.log(newNames);
+
+*/
+
+// Task 04
+// Create an array nums = [2, 3, 4]. Use map() to calculate the square of every number
+// and print the new array.
+// (Hint: 2 × 2 = 4)
+
+/*
+let nums=[2, 3, 4];
+const sqr=nums.map((item)=>item*item);
+console.log(sqr);
+*/
+
+// Task 05
+// Create an array nums = [2, 3, 4]. Use map() to calculate the cube of every number
+// and print the new array.
+// (Hint: 2 × 2 × 2 = 8)
+
+/*
+
+let nums1=[2, 3, 4];
+const cube =nums1.map((item)=>item*item*item);
+console.log(cube);
+
+*/
+
+
+
+// Task 06
+// Create an array prices = [100, 200, 300]. Use map() to convert every price into a
+// string with the ₹ symbol and print the new array.
+// (Example: "₹100")
+
+/*
+ let prices = [100, 200, 300];
+ let newPrices=prices.map((price)=>"₹"+price);
+ console.log(newPrices);
+
+ */
+
+
+
+// Task 07
+// Create an array words = ["apple", "mango", "kiwi"]. Use map() to find the length of
+// every string and print the new array.
+
+/*
+ let words = ["apple", "mango", "kiwi"];
+ const wordLength=words.map((item)=>item.length);
+ console.log(wordLength);
+ */
+
+
+// Task 08
+// Create an array names = ["HELLO", "WORLD"]. Use map() to convert every string into
+// lowercase and print the new array.
+
+/*
+let  names = ["HELLO", "WORLD"];
+let newName=names.map((item)=>item.toLowerCase());
+console.log(newName);
+*/
+
+
+// Task 09
+// Create an array names = ["Rohan", "Rahul"]. Use map() to add the word "Student -"
+// before every name and print the new array.
+// (Example: "Student - Rohan")
+
+/*
+ let names = ["Rohan", "Rahul"];
+ const newName=names.map((item)=>'student-'+item);
+ console.log(newName);
+*/
+
+
+
+
+// Task 10
+// Create an array nums = [10, 20, 30]. Use map() to multiply every element by its index
+// and print the new array.
+// (Hint: index starts from 0)
+
+/*
+
+let nums = [10, 20, 30];
+const newNum=nums.map((item,index)=>item*index);
+console.log(newNum);
+
+*/
+
+
+
+
+// ================================================================================
+// TOPIC 2: ARRAY filter() METHOD — Select Elements by Condition
+// ================================================================================
+
+// Task 11
+// Create an array nums = [1, 2, 3, 4, 5, 6, 7, 8]. Use filter() to print only even
+// numbers.
+
+
+/*
+  let nums = [1, 2, 3, 4, 5, 6, 7, 8];
+  const newNums=nums.filter((item)=>item%2==0);
+  console.log(newNums);
+  */
+
+
+
+// Task 12
+// Create an array nums = [1, 2, 3, 4, 5, 6, 7, 8]. Use filter() to print only odd
+// numbers.
+
+  /*
+  let num = [1, 2, 3, 4, 5, 6, 7, 8];
+  const newNum=num.filter((item)=>item%2==1);
+  console.log(newNum);
+  */
+  
+
+
+// Task 13
+// Create an array nums = [10, 30, 55, 70, 90]. Use filter() to print only numbers
+// greater than 50.
+
+/*
+  let nums = [10, 30, 55, 70, 90];
+  const newNums =nums.filter((item)=>item>50);
+  console.log(newNums);
+
+
+*/
+
+
+// Task 14
+// Create an array nums = [5, 10, 15, 25, 30]. Use filter() to print only numbers less
+// than 20.
+
+
+/*
+ let nums = [5, 10, 15, 25, 30];
+ let newNum=nums.filter((item)=>item<20);
+ console.log(newNum);
+
+*/
+
+
+// Task 15
+// Create an array nums = [-5, 10, -2, 8]. Use filter() to print only positive numbers.
+
+/*
+let nums = [-5, 10, -2, 8];
+let newNum=nums.filter((item)=>item>0);
+console.log(newNum);
+*/
+
+
+// Task 16
+// Create an array nums = [-5, 10, -2, 8]. Use filter() to remove negative numbers and
+// print the new array.
+
+
+/*
+let  nums = [-5, 10, -2, 8];
+let newNum=nums.filter((item)=>item)
+
+
+
+
+*/
+
+
+
+
+
+
+
+
+// Task 17
+// Create an array names = ["rohan", "rahul", "sneha", "om"]. Use filter() to print only
+// names whose length is greater than 5.
+
+
+/*
+let  names = ["rohan", "rahul", "sneha", "om"];
+const newName=names.filter((item)=>item.length>5);
+console.log(newName);
+*/
+
+
+
+
+// Task 18
+// Create an array nums = [10, 15, 20, 25, 33]. Use filter() to print only numbers
+// divisible by 5.
+
+
+/*
+ let nums = [10, 15, 20, 25, 33];
+let newNum=nums.filter((item)=>item%5==0);
+console.log(newNum);
+*/
+
+
+
+// Task 19
+// Create an array nums = [1, 2, 2, 3, 3, 4]. Use filter() to remove duplicate values
+// and print the new array.
+// (Hint: use indexOf())
+
+
+
+//  let nums = [1, 2, 2, 3, 3, 4];
+// let newNum=nums.filter((item,index)=>  )
+
+
+// Task 20
+// Create an array marks = [20, 35, 40, 50, 60]. Use filter() to print only marks greater
+// than or equal to 35.
+
+/*
+
+let marks = [20, 35, 40, 50, 60];
+const newMarks=marks.filter((item)=>item>=35);
+console.log(newMarks);
+
+
+*/
+
+
+// ================================================================================
+// TOPIC 3: push() & pop() — Add and Remove from End
+// ================================================================================
+
+// Task 21
+// Create an array fruits = ["apple", "banana"]. Use push() to add "mango" at the end
+// and print the updated array.
+
+
+/*
+let fruits = ["apple", "banana"];
+fruits.push("mango");
+console.log(fruits);
+*/
+
+
+// Task 22
+// Create an array colors = ["red", "blue"]. Use push() to add "green", "yellow", and
+// "orange" and print the updated array.
+
+/*
+
+let colors = ["red", "blue"];
+colors.push("green","yellow","orange");
+console.log(colors);
+
+
+
+*/
+
+
+
+
+// Task 23
+// Create an array subjects = ["Math", "English"]. Use push() to add your favorite subject
+// and print the updated array.
+
+/*
+let subjects = ["Math", "English"];
+subjects.push("Physics");
+console.log(subjects);
+
+*/
+
+
+// Task 24
+// Create an array nums = [1, 2, 3]. Use push() to add 4 and print the updated array.
+
+/*
+let  nums = [1, 2, 3];
+nums.push(4);
+console.log(nums);
+*/
+
+
+
+// Task 25
+// Create an array nums = [1, 2, 3, 4, 5]. Use pop() to remove the last element and print
+// the updated array.
+
+
+/*
+let nums = [1, 2, 3, 4, 5];
+nums.pop(5);
+console.log(nums);
+
+*/
+
+
+
+// Task 26
+// Create an array nums = [1, 2, 3, 4, 5]. Use pop() twice and print the remaining array.
+
+
+/*
+let  nums = [1, 2, 3, 4, 5];
+nums.pop();
+nums.pop();
+console.log(nums);
+
+*/
+
+
+
+// Task 27
+// Create an array nums = [10, 20, 30]. Use pop() and store the removed value in a variable.
+// Print the removed value and the updated array.
+
+/*
+
+let nums = [10, 20, 30];
+
+console.log(nums.pop());
+console.log(nums);
+
+
+*/
+
+
+// Task 28
+// Create an array colors = ["red", "green", "blue"]. Use pop() to remove the last color
+// and print the updated array.
+
+
+/*
+let colors = ["red", "green", "blue"];
+colors.pop();
+console.log(colors);
+
+
+*/
+
+
+
+// ================================================================================
+// TOPIC 4: forEach() — Loop Through Array
+// ================================================================================
+
+// Task 29
+// Create an array nums = [1, 2, 3, 4, 5]. Use forEach() to print every element.
+
+
+/*
+let nums = [1, 2, 3, 4, 5];
+nums.forEach((item)=>console.log(item));
+
+*/
+
+// Task 30
+// Create an array names = ["Rohan", "Rahul", "Sneha"]. Use forEach() to print each name
+// with its index.
+// (Example: 0: Rohan)
+
+/*
+
+let  names = ["Rohan", "Rahul", "Sneha"];
+names.forEach((item,index)=>console.log(item,index));
+
+*/
+
+
+// Task 31
+// Create an array nums = [10, 20, 30]. Use forEach() to calculate the sum of all numbers
+// and print the total.
+/*
+let  nums = [10, 20, 30];
+let sum=0;
+nums.forEach((item)=>{
+    sum=sum+item;
+});
+console.log(sum);
+
+*/
+
+
+
+
+// Task 32
+// Create an array nums = [1, 2, 3, 4, 5, 6]. Use forEach() to print only even numbers.
+/*
+
+let  nums = [1, 2, 3, 4, 5, 6];
+nums.forEach((item)=>{
+if(item%2==0){
+    console.log(item);
+}
+});
+
+*/
+
+
+
+
+
+
+
+// ================================================================================
+// TOPIC 5: reduce() — Combine All Elements into One Value
+// ================================================================================
+
+// Task 33
+// Create an array nums = [1, 2, 3, 4, 5]. Use reduce() to find the sum of all elements
+// and print the result.
+
+
+/*
+let nums = [1, 2, 3, 4, 5];
+let demo=nums.reduce((sum,item)=>sum+item,0);
+console.log(demo);
+
+*/
+
+
+// Task 34
+// Create an array nums = [2, 3, 4]. Use reduce() to find the product of all elements
+// and print the result.
+
+
+/*
+let nums = [2, 3, 4];
+const prod=nums.reduce((prod,item)=>prod*item,1);
+console.log(prod);
+
+*/
+
+// Task 35
+// Create an array nums = [5, 10, 15, 20]. Use reduce() to find the largest number and
+// print the result.
+
+/*
+
+let nums = [5, 10, 15, 20];
+const larger=nums.reduce((num,item)=>num>item?num:item);
+ console.log(larger);
+
+*/
+
+
+
+// Task 36
+// Create an array nums = [5, 10, 15, 20]. Use reduce() to find the smallest number and
+// print the result.
+/*
+
+let nums = [5, 10, 15, 20];
+const smaller=nums.reduce((num,item)=>num<item?num:item);
+ console.log(smaller);
+
+
+*/
+
+
+
+// ================================================================================
+// TOPIC 6: slice() — Copy Part of an Array
+// ================================================================================
+
+// Task 37
+// Create an array nums = [10, 20, 30, 40, 50]. Use slice() to copy the first three
+// elements and print the result.
+/*
+let nums = [10, 20, 30, 40, 50];
+
+let sliced=nums.slice(0,3);
+console.log(sliced);
+*/
+
+// Task 38
+// Create an array nums = [10, 20, 30, 40, 50]. Use slice() to copy the last two elements
+// and print the result.
+
+/*
+
+let nums = [10, 20, 30, 40, 50];
+let sliced=nums.slice(-2);
+console.log(sliced);
+*/
+
+
+
+// Task 39
+// Create an array nums = [10, 20, 30, 40, 50, 60]. Use slice() to extract elements from
+// index 2 to 5 and print the result.
+  let nums = [10, 20, 30, 40, 50, 60];
+  let sliced=nums.slice(-4);
+  console.log(sliced);
+
+
+
+
+
+// Task 40
+// Create an array nums = [1, 2, 3, 4, 5]. Use slice() to copy elements without changing
+// the original array. Print both the original array and the copied array.
+/*
+let  num = [1, 2, 3, 4, 5];
+let slicing=num.slice(-5);
+console.log(slicing);
+console.log(num);
+*/
+
+
+
+// ================================================================================
+// TOPIC 7: splice() — Add or Remove Elements
+// ================================================================================
+
+// Task 41
+// Create an array fruits = ["apple", "banana", "mango", "grape"]. Use splice() to remove
+// one element from index 2 and print the updated array.
+let fruits = ["apple", "banana", "mango", "grape"];
+let spilced=fruits.splice();
+
+// Task 42
+// Create an array nums = [1, 2, 3, 4, 5, 6]. Use splice() to remove two elements starting
+// from index 3 and print the updated array.
+
+// Task 43
+// Create an array fruits = ["apple", "banana"]. Use splice() to add "mango" and "grape"
+// at index 1 and print the updated array.
+
+// Task 44
+// Create an array colors = ["red", "blue", "green"]. Use splice() to replace "blue" with
+// "yellow" at index 1 and print the updated array.
+
+
+// ================================================================================
+// TOPIC 8: join() — Convert Array to String
+// ================================================================================
+
+// Task 45
+// Create an array words = ["I", "love", "JavaScript"]. Use join() with a comma (,)
+// and print the result.
+
+
+/*
+let words = ["I", "love", "JavaScript"];
+let newWords =words.join(",");
+console.log(newWords);
+
+
+*/
+
+
+
+// Task 46
+// Create an array days = ["Mon", "Tue", "Wed"]. Use join() with a hyphen (-) and print
+// the result.
+/*
+let days = ["Mon", "Tue", "Wed"];
+let Days=days.join("-");
+console.log(days);
+*/
+
+
+// Task 47
+// Create an array sentence = ["Hello", "students"]. Use join() with a space to make a
+// sentence and print the result.
+// (Example: "Hello students")
+
+/*
+
+let sentence = ["Hello", "students"];
+let newSen=sentence.join(" " );
+console.log(newSen);
+
+*/
+
+
+// ================================================================================
+// TOPIC 9: reverse() — Reverse an Array
+// ================================================================================
+
+// Task 48
+// Create an array nums = [1, 2, 3, 4, 5]. Use reverse() and print the reversed array.
+
+/*
+let nums = [1, 2, 3, 4, 5];
+console.log(nums.reverse());
+
+*/
+
+
+
+// Task 49
+// Create an array letters = ["a", "b", "c", "d"]. Use reverse() and print both the
+// original array and the reversed array.
+
+
+/*
+let letters = ["a", "b", "c", "d"];
+console.log(letters.reverse());
+
+*/
+
+
+// ================================================================================
+// TOPIC 10: MIXED PRACTICE — Combine Array Methods
+// ================================================================================
+
+// Task 50
+// Create an array nums = [10, 20, 30, 40, 50]. Write one program that uses push(), pop(),
+// slice(), splice(), join(), reverse(), forEach(), and reduce() together.
+// Print the result after each step using console.log().
+
+
+
+
+
+
+        </script>
+    </head>
+    <body>
+
+    </body>
+</html>

@@ -1,0 +1,78 @@
+<html>
+
+<head>
+    <script>
+        // Array in Javascript----
+        let arr = ["Radha", "Gopu", "Sukku", "Kishori", 6];
+        console.log(arr[2]);
+        console.log(arr[1]);
+        // let arrSize=arr.length;
+        console.log(arr.length, "is the size.");
+        // for....of
+        for (let y of arr) {
+            console.log(y);
+        }
+        // forEach()---------
+        arr.forEach((item, index, arr) => {
+            console.log(item, index, arr);
+
+        })
+
+        // filter()
+
+        let demo = [1, 2, 4, 8, 9, 6]
+        const newDemo = demo.filter((ele) => ele % 2 == 0);
+        console.log(newDemo);
+
+
+        // let arr1 = [10, 22, 30, 45, 52, 62, 70];
+        // map()------
+
+        let demo1 = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+        const newDemo1 = demo1.map((elem) => elem *elem);
+        console.log(demo1,newDemo1);
+
+
+        // reduce()
+        let number=[1,2,3,4,5,6,7];
+        let sum=number.reduce((acc,num)=>acc+num,0);
+        console.log(sum);
+
+        // slice()---------------
+        let fruits=["mango","apple","banana","litchi","guava"];
+        let slicedFruits=fruits.slice(0,2);
+        console.log(slicedFruits);
+
+        // splice()----add,rename,delete
+        let splicedFruits=fruits.splice(0,3);
+        console.log(fruits,splicedFruits);
+
+        // reverse()
+        fruits.reverse();
+        console.log(fruits);
+
+
+        // push()--
+        fruits.push("watermelon");
+        console.log(fruits);
+
+        // pop()--------
+        fruits.pop("watermelon");
+        console.log(fruits);
+
+        // join()----------------
+        let str=fruits.join("__");
+        console.log(str);
+        
+
+
+
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        // 1.Named function/traditional func
+
+        function demo() {
+            console.log("Hellooo...Everyone!");
+        }
+
+        demo();
+        // 2.Function Expression/Anonymous 
+
+        const test=function(){
+            console.log("This is a function expression");
+        }
+        test();
+        // 3.Arrow Function
+
+        const ArrFn=()=>{
+            console.log("This is an arrow function");
+        }
+        ArrFn();
+
+        // 4.Immediately invoked Function expression
+        (function(){
+            console.log("This is an immediate revoke function");
+        })();
+
+
+    const add=(x=1,y=2)=>{
+        console.log(x+y);
+    }
+    add(2,8); 
+
+
+    // 1.no parameters and no return value
+    const demo1=()=>{
+        console.log("Hello");
+
+    }
+    demo1();
+    // 2.no parameter with return value
+    const test1=()=>{
+        let y=60;
+        return y;
+    }
+    const a1=test1();
+    console.log(a1);
+
+    // 3.parameter with no return value.
+    const sum=(a,b)=>{
+        console.log(a+b);
+    }
+    sum(2,6);
+
+    // 4.Parameter with return value 
+    const mul=(m,n)=>{
+        const res=m*n;
+        return res;
+    }
+    const result=mul(5,4);
+    console.log(result);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       
+       
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>
